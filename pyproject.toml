@@ -1,0 +1,12 @@
+[project]
+name = "indexnow-mcp"
+version = "1.0.0"
+description = "MCP server for the IndexNow protocol - let AI agents submit URLs to Bing, Yandex, Seznam and Naver instantly"
+readme = "README.md"
+license = {text = "MIT"}
+requires-python = ">=3.10"
+dependencies = ["mcp>=1.0.0"]
+
+[project.urls]
+Homepage = "https://cloudcoder.dev/services/mcp-ai-agents"
+Repository = "https://github.com/cyber-kani/indexnow-mcp"
